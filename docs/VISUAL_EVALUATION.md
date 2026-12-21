@@ -11,3 +11,11 @@ Analysis: report paired differences with uncertainty intervals, errors by condit
 Accessibility: test colour contrast, keyboard navigation, readable axis labels, and text equivalents. Use signs and labels, not colour alone. Report limitations of the interface and participant sample.
 
 No participants were recruited and no user-study findings are claimed.
+
+## Implemented demonstration workflow (v2)
+
+Run `streamlit run study_app.py` locally. An anonymous session code and one of four encoding/profile orders are assigned; the pilot does not transmit responses automatically. Participants compare signed bars and lollipops on two different fictional profiles, with randomized encoding/profile order. Tasks identify the largest positive and most negative feature contribution and distinguish model association from causation. Responses record accuracy, confidence (1–5), and elapsed task time (includes interaction overhead). At completion the session can be exported to CSV or cleared.
+
+This software is a demonstration and requires institutional ethics review or determination, consent materials, recruitment criteria, sample-size justification and accessibility testing before actual participant data collection. The random assignment is not guaranteed balanced in small samples; use a controlled allocation schedule and record order for a formal study. Profile difficulty may differ: counterbalance and pilot task equivalence.
+
+Pre-specify primary outcome as proportion of correct responses to the two attribution tasks, and secondary outcomes as causal-interpretation accuracy, task time and confidence. Analyse paired within-person differences with uncertainty intervals, consider profile and order effects, and report missing data. Do not pool pilot development interactions with participant data. No human study has been conducted.

@@ -1,0 +1,86 @@
+{
+  "dataset": {
+    "input_rows": 253680,
+    "retained_rows": 253680,
+    "excluded_invalid_or_missing": 0,
+    "identical_feature_and_label_rows": 24206,
+    "sha256": "9f71fda9d4ae5f4878c99b9233b6a16accfa9a17c194116a6b78100540934964"
+  },
+  "unique_feature_patterns": 227908,
+  "seed": 42,
+  "splits": {
+    "row_stratified": {
+      "sizes": [
+        152208,
+        50736,
+        50736
+      ],
+      "positive_fractions": [
+        0.1393356459581625,
+        0.13932907600126143,
+        0.13932907600126143
+      ],
+      "pattern_overlap": {
+        "train_validation": 4405,
+        "train_test": 4369,
+        "validation_test": 2113,
+        "test_rows_with_train_pattern": 6087
+      },
+      "metrics": {
+        "Logistic regression": {
+          "roc_auc": 0.8192179076136222,
+          "average_precision": 0.3942235163656193,
+          "brier": 0.09997521962673225,
+          "sensitivity": 0.8238789079077663,
+          "specificity": 0.6661094190120687,
+          "threshold": 0.11221136786863004
+        },
+        "Gradient boosting": {
+          "roc_auc": 0.8266774884392927,
+          "average_precision": 0.42289912349506914,
+          "brier": 0.0974439268162607,
+          "sensitivity": 0.7885132267647474,
+          "specificity": 0.7141090526026519,
+          "threshold": 0.14009422711677078
+        }
+      }
+    },
+    "feature_grouped": {
+      "sizes": [
+        152125,
+        50815,
+        50740
+      ],
+      "positive_fractions": [
+        0.13937222678718159,
+        0.1393682967627669,
+        0.139180134016555
+      ],
+      "pattern_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0,
+        "test_rows_with_train_pattern": 0
+      },
+      "metrics": {
+        "Logistic regression": {
+          "roc_auc": 0.8214280376606905,
+          "average_precision": 0.4033251944600281,
+          "brier": 0.09914524927955773,
+          "sensitivity": 0.7960917587085812,
+          "specificity": 0.6993223132927332,
+          "threshold": 0.126912876188242
+        },
+        "Gradient boosting": {
+          "roc_auc": 0.8298473406909807,
+          "average_precision": 0.43343527263805737,
+          "brier": 0.0964886723306568,
+          "sensitivity": 0.8347493627867459,
+          "specificity": 0.6686661477173863,
+          "threshold": 0.11623235005082992
+        }
+      }
+    }
+  },
+  "max_reproduction_difference": 0.0
+}

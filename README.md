@@ -1,7 +1,7 @@
 # VisHealth-XAI
 ### Interactive visual analytics for diabetes health indicators
 
-A research-oriented data visualization and explainable machine learning project using real-world CDC survey data. The interactive Streamlit application integrates model performance evaluation, calibration, feature attribution, demographic subgroup analysis, and individual-level explanations using fictional profiles.
+This research project explores interactive data visualization and explainable machine learning using CDC Diabetes Health Indicators data. The framework integrates model performance evaluation, calibration, feature attribution, demographic subgroup analysis, and individual-level explanations using hypothetical profiles.
 
 > **Scope:** This is a cross-sectional classification study of a self-reported diabetes/prediabetes label, not a future diabetes risk predictor, diagnosis, or clinical decision support tool.
 
@@ -12,7 +12,7 @@ A research-oriented data visualization and explainable machine learning project 
 3. How do sensitivity and specificity differ by age, reported sex and income category under a common threshold?
 4. How do linear SHAP and LIME convey local model behaviour, and where do their interpretations differ?
 
-## Actual results
+## Experimental results
 
 The analysis used all 253,680 valid rows and 21 survey features from UCI dataset 891. The positive label fraction was 13.93%. A stratified 60/20/20 split produced 152,208 training, 50,736 validation and 50,736 test rows. The identifier was excluded.
 
@@ -38,6 +38,16 @@ The baseline accuracy is about 86%, which is misleading because it predicts ever
 
 ![Age subgroup sensitivity and specificity](outputs/age_subgroups.png)
 
+## Extended evaluation (v2)
+
+- Exploratory analysis: per-feature distributions, observed label fractions, row-based Wilson intervals and Spearman correlation.
+- Computational reproduction: all 12 reimplemented evaluation quantities matched the original recorded values.
+- Feature-pattern grouped split: 6,087 test rows originally shared a training pattern; the grouped split has zero overlap. Grouped ROC-AUC: logistic 0.8214, gradient boosting 0.8298.
+- Matched interactive encodings: signed bars and lollipops using the same attribution values, order and scale.
+- Proposed human-centred study: run `streamlit run study_app.py` to explore the anonymous local pilot workflow. No human evaluation results are claimed.
+
+Read [extended research evaluation](docs/EXTENDED_RESEARCH.md) and [contribution log](docs/CONTRIBUTION_LOG.md).
+
 ## Quick start
 
 Python 3.12 is recommended. Clone or download the repository, then run:
@@ -50,6 +60,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m src.train
 python -m src.scenarios
+python -m src.extended_analysis
 python -m pytest -q
 streamlit run app.py
 ```
@@ -64,7 +75,7 @@ src/data.py              Dataset retrieval, schema validation, audit
 src/train.py             Model fitting, evaluation and aggregate charts
 src/explain.py           Exact independent-background linear SHAP
 src/scenarios.py         Fictional profiles and LIME local surrogates
-outputs/                Actual study outputs, figures and trained logistic artifact
+outputs/                Experimental results, visualizations and trained model
 docs/RESEARCH_REPORT.md Methods, interpretation and limitations
 docs/VISUAL_EVALUATION.md Planned visualization study protocol
 data/README.md          Provenance and data access
@@ -90,4 +101,4 @@ This observational study has no longitudinal outcome, laboratory confirmation, s
 - Lundberg & Lee (2017), A Unified Approach to Interpreting Model Predictions: https://arxiv.org/abs/1705.07874
 - Ribeiro, Singh & Guestrin (2016), “Why Should I Trust You?”: https://arxiv.org/abs/1602.04938
 
-This is a research portfolio prototype, not a peer-reviewed publication. Review its methodology, rerun the code and understand each result before presenting it as your own work.
+This project is an exploratory research implementation. It has not undergone peer review or clinical validation. See docs/CONTRIBUTION_LOG.md for the personal verification and contribution checklist.

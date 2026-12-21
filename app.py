@@ -7,6 +7,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 from src.data import FEATURES, LABELS
+from src.extended_views import eda_view, robustness_view, compare_view
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/"outputs"
 st.set_page_config(page_title="VisHealth-XAI | Survey analytics",page_icon="📊",layout="wide")
@@ -28,7 +29,7 @@ a.metric("Survey records",f"{m['dataset']['retained_rows']:,}")
 b.metric("Positive label fraction",f"{m['label_fraction']['all']:.1%}")
 c.metric("Held-out test records",f"{m['splits']['test']:,}")
 d.metric("Selected model",m["selected_by_validation_auc"])
-tabs=st.tabs(["Model evaluation","Explainability","Subgroup performance","Scenario attribution","Research notes"])
+tabs=st.tabs(["Model evaluation","Explainability","Subgroup performance","Scenario attribution","Research notes","Exploratory data","Robustness","Visualization comparison"])
 palette=["#008486","#D07547","#758BA0"]
 with tabs[0]:
     st.subheader("Model comparison on the held-out test set")
@@ -107,3 +108,10 @@ How do complementary visualizations reveal model performance, attribution direct
 - Data source: [UCI CDC Diabetes Health Indicators, dataset 891](https://archive.ics.uci.edu/dataset/891/cdc+diabetes+health+indicators).
 """)
     st.json(m["dataset"])
+
+with tabs[5]:
+    eda_view(OUT)
+with tabs[6]:
+    robustness_view(OUT)
+with tabs[7]:
+    compare_view(OUT)
