@@ -1,0 +1,43 @@
+profile,feature,label,value,shap
+Fictional profile A,HighBP,High blood pressure,0.0,-0.3228336461757831
+Fictional profile A,HighChol,High cholesterol,0.0,-0.24983565284705817
+Fictional profile A,CholCheck,Recent cholesterol check,1.0,0.04623919512785067
+Fictional profile A,BMI,BMI,24.0,-0.2775548229366819
+Fictional profile A,Smoker,Smoking history,0.0,0.00558535669953783
+Fictional profile A,Stroke,Stroke history,0.0,-0.006387110358470355
+Fictional profile A,HeartDiseaseorAttack,Heart disease / attack,0.0,-0.020403668559627594
+Fictional profile A,PhysActivity,Physical activity,1.0,-0.013514723835048334
+Fictional profile A,Fruits,Fruit consumption,1.0,-0.027563852496316023
+Fictional profile A,Veggies,Vegetable consumption,1.0,-0.002742947150000315
+Fictional profile A,HvyAlcoholConsump,Heavy alcohol consumption,0.0,0.04345887103253064
+Fictional profile A,AnyHealthcare,Healthcare access,1.0,0.004511403606940063
+Fictional profile A,NoDocbcCost,Cost barrier to doctor,0.0,-0.0013866413574657119
+Fictional profile A,GenHlth,General health (1–5),2.0,-0.2728831276625372
+Fictional profile A,MentHlth,Poor mental health days,0.0,0.013467151928842675
+Fictional profile A,PhysHlth,Poor physical health days,0.0,0.031692776134587416
+Fictional profile A,DiffWalk,Difficulty walking,0.0,-0.022111060578820983
+Fictional profile A,Sex,Reported sex,0.0,-0.11185973637058476
+Fictional profile A,Age,Age category,4.0,-0.5069417171839381
+Fictional profile A,Education,Education category,5.0,0.0012843213681812756
+Fictional profile A,Income,Income category,7.0,-0.052466094591394716
+Fictional profile B,HighBP,High blood pressure,1.0,0.42878565780616124
+Fictional profile B,HighChol,High cholesterol,1.0,0.33975742975438106
+Fictional profile B,CholCheck,Recent cholesterol check,1.0,0.04623919512785067
+Fictional profile B,BMI,BMI,34.0,0.35645632003371547
+Fictional profile B,Smoker,Smoking history,0.0,0.00558535669953783
+Fictional profile B,Stroke,Stroke history,0.0,-0.006387110358470355
+Fictional profile B,HeartDiseaseorAttack,Heart disease / attack,1.0,0.19615037816820147
+Fictional profile B,PhysActivity,Physical activity,0.0,0.04220770236185915
+Fictional profile B,Fruits,Fruit consumption,1.0,-0.027563852496316023
+Fictional profile B,Veggies,Vegetable consumption,1.0,-0.002742947150000315
+Fictional profile B,HvyAlcoholConsump,Heavy alcohol consumption,0.0,0.04345887103253064
+Fictional profile B,AnyHealthcare,Healthcare access,1.0,0.004511403606940063
+Fictional profile B,NoDocbcCost,Cost barrier to doctor,0.0,-0.0013866413574657119
+Fictional profile B,GenHlth,General health (1–5),4.0,0.7925128553377951
+Fictional profile B,MentHlth,Poor mental health days,0.0,0.013467151928842675
+Fictional profile B,PhysHlth,Poor physical health days,0.0,0.031692776134587416
+Fictional profile B,DiffWalk,Difficulty walking,1.0,0.10962059389828814
+Fictional profile B,Sex,Reported sex,0.0,-0.11185973637058476
+Fictional profile B,Age,Age category,10.0,0.24598037011116236
+Fictional profile B,Education,Education category,5.0,0.0012843213681812756
+Fictional profile B,Income,Income category,7.0,-0.052466094591394716
