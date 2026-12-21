@@ -1,7 +1,7 @@
 # VisHealth-XAI
 ### Interactive visual analytics for diabetes health indicators
 
-A research-oriented data visualization and explainable machine learning portfolio project using real CDC survey data. The interactive Streamlit application links model discrimination, calibration, feature attribution, subgroup performance and fictional-profile explanation views.
+A research-oriented data visualization and explainable machine learning project using real-world CDC survey data. The interactive Streamlit application integrates model performance evaluation, calibration, feature attribution, demographic subgroup analysis, and individual-level explanations using fictional profiles.
 
 > **Scope:** This is a cross-sectional classification study of a self-reported diabetes/prediabetes label, not a future diabetes risk predictor, diagnosis, or clinical decision support tool.
 
